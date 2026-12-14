@@ -1,7 +1,7 @@
 package com.example.demo;
 
-import com.example.demo.entity.Depot;
-import com.example.demo.repository.DepotRepository;
+import com.example.demo.routing.internal.entity.Depot;
+import com.example.demo.routing.internal.repository.DepotRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

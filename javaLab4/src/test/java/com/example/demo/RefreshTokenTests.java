@@ -1,8 +1,9 @@
 package com.example.demo;
 
-import com.example.demo.entity.*;
-import com.example.demo.repository.AppUserRepository;
-import com.example.demo.service.RefreshTokenService;
+import com.example.demo.identity.AppUser;
+import com.example.demo.identity.Role;
+import com.example.demo.identity.internal.repository.AppUserRepository;
+import com.example.demo.identity.internal.service.RefreshTokenService;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

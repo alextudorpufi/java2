@@ -1,7 +1,15 @@
 package com.example.demo;
 
-import com.example.demo.entity.*;
-import com.example.demo.service.*;
+import com.example.demo.routing.internal.entity.Customer;
+import com.example.demo.routing.internal.entity.Delivery;
+import com.example.demo.routing.internal.entity.Depot;
+import com.example.demo.routing.internal.entity.Driver;
+import com.example.demo.routing.internal.entity.Vehicle;
+import com.example.demo.routing.internal.service.CustomerService;
+import com.example.demo.routing.internal.service.DeliveryService;
+import com.example.demo.routing.internal.service.DepotService;
+import com.example.demo.routing.internal.service.DriverService;
+import com.example.demo.routing.internal.service.VehicleService;
 import jakarta.persistence.EntityManager;
 import org.junit.jupiter.api.Test;
 import org.springframework.security.test.context.support.WithMockUser;

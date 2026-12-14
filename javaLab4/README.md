@@ -25,7 +25,7 @@ Flyway executes the versioned SQL in `src/main/resources/db/migration` before Hi
 
 ## 1. Entities and associations
 
-All entities are in `com.example.demo.entity`. Each persistent entity maps to its existing table and uses a generated `Long` ID. Decimal coordinates and quantities use `BigDecimal`; delivery timestamps use `OffsetDateTime` to match PostgreSQL's timestamp with time zone.
+Routing entities live in `com.example.demo.routing.internal.entity`. They map to their existing tables and use generated `Long` IDs. Decimal coordinates and quantities use `BigDecimal`; delivery timestamps use `OffsetDateTime` to match PostgreSQL's timestamp with time zone.
 
 | Association | Owning side (writes the foreign key) | Inverse side |
 | --- | --- | --- |
@@ -132,3 +132,8 @@ consumes it and records the result. Both consumers route exhausted records to de
 See the worker README for the component flow, Docker broker setup, demo commands,
 solver assumptions, retry behavior, and implementation decisions. Flyway V5 adds
 the durable jobs/outbox table.
+
+## Module architecture
+
+See the [VROS module guide](docs/modular-monolith.md) for module responsibilities,
+the generated dependency diagram, and the optimization event flow.

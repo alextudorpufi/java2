@@ -1,6 +1,6 @@
 package com.example.demo;
 
-import com.example.demo.config.AuthenticationConfiguration;
+import com.example.demo.identity.internal.config.AuthenticationConfiguration;
 import org.junit.jupiter.api.Test;
 import org.springframework.mock.env.MockEnvironment;
 import static org.junit.jupiter.api.Assertions.*;

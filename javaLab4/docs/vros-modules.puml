@@ -1,0 +1,38 @@
+@startuml
+title <size:24>DemoApplication</size>
+
+set separator none
+top to bottom direction
+
+<style>
+  root {
+    BackgroundColor: #ffffff
+    FontColor: #444444
+  }
+</style>
+
+!include <C4/C4>
+!include <C4/C4_Context>
+!include <C4/C4_Component>
+
+System_Boundary("DemoApplication_boundary", "DemoApplication", $tags="") {
+  Container_Boundary("DemoApplication.DemoApplication_boundary", "DemoApplication", $tags="") {
+    Component(DemoApplication.DemoApplication.SharedWebInfrastructure, "Shared Web Infrastructure", $techn="Module", $descr="", $tags="", $link="")
+    Component(DemoApplication.DemoApplication.IdentityandAccess, "Identity and Access", $techn="Module", $descr="", $tags="", $link="")
+    Component(DemoApplication.DemoApplication.RoutePlanning, "Route Planning", $techn="Module", $descr="", $tags="", $link="")
+    Component(DemoApplication.DemoApplication.OptimizationJobs, "Optimization Jobs", $techn="Module", $descr="", $tags="", $link="")
+    Component(DemoApplication.DemoApplication.OptimizationDispatch, "Optimization Dispatch", $techn="Module", $descr="", $tags="", $link="")
+  }
+
+}
+
+Rel(DemoApplication.DemoApplication.RoutePlanning, DemoApplication.DemoApplication.SharedWebInfrastructure, "depends on", $techn="", $tags="", $link="")
+Rel(DemoApplication.DemoApplication.RoutePlanning, DemoApplication.DemoApplication.IdentityandAccess, "uses", $techn="", $tags="", $link="")
+Rel(DemoApplication.DemoApplication.OptimizationJobs, DemoApplication.DemoApplication.RoutePlanning, "uses", $techn="", $tags="", $link="")
+Rel(DemoApplication.DemoApplication.OptimizationDispatch, DemoApplication.DemoApplication.OptimizationJobs, "listens to", $techn="", $tags="", $link="")
+Rel(DemoApplication.DemoApplication.OptimizationDispatch, DemoApplication.DemoApplication.OptimizationJobs, "uses", $techn="", $tags="", $link="")
+Rel(DemoApplication.DemoApplication.IdentityandAccess, DemoApplication.DemoApplication.SharedWebInfrastructure, "depends on", $techn="", $tags="", $link="")
+
+SHOW_LEGEND(true)
+hide stereotypes
+@enduml

@@ -1,9 +1,13 @@
 package com.example.demo;
 
-import com.example.demo.dto.ScenarioRequest;
-import com.example.demo.entity.*;
-import com.example.demo.repository.*;
-import com.example.demo.service.ScenarioService;
+import com.example.demo.routing.internal.dto.ScenarioRequest;
+import com.example.demo.identity.AppUser;
+import com.example.demo.identity.Role;
+import com.example.demo.routing.internal.entity.Driver;
+import com.example.demo.identity.internal.repository.AppUserRepository;
+import com.example.demo.routing.internal.repository.CustomerRepository;
+import com.example.demo.routing.internal.repository.DriverRepository;
+import com.example.demo.routing.internal.service.ScenarioService;
 import org.junit.jupiter.api.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

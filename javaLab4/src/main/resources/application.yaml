@@ -39,6 +39,13 @@ spring:
     clean-disabled: true
     validate-on-migrate: true
 
+  modulith:
+    events:
+      republish-outstanding-events-on-restart: ${app.optimization.dispatch-enabled:true}
+      jdbc:
+        schema-initialization:
+          enabled: false
+
   sql:
     init:
       mode: never

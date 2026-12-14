@@ -1,10 +1,12 @@
 package com.example.demo;
 
-import com.example.demo.entity.Customer;
-import com.example.demo.entity.Delivery;
-import com.example.demo.search.DeliveryFilter;
-import com.example.demo.seed.PopulationService;
-import com.example.demo.service.*;
+import com.example.demo.routing.internal.entity.Customer;
+import com.example.demo.routing.internal.entity.Delivery;
+import com.example.demo.routing.internal.search.DeliveryFilter;
+import com.example.demo.routing.internal.seed.PopulationService;
+import com.example.demo.routing.internal.service.CustomerService;
+import com.example.demo.routing.internal.service.DeliverySearchService;
+import com.example.demo.routing.internal.service.DeliveryService;
 import jakarta.persistence.EntityManagerFactory;
 import org.hibernate.SessionFactory;
 import org.junit.jupiter.api.BeforeEach;

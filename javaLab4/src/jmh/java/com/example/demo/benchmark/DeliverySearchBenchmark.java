@@ -1,10 +1,10 @@
 package com.example.demo.benchmark;
 
 import com.example.demo.DemoApplication;
-import com.example.demo.search.DeliveryFilter;
-import com.example.demo.search.DeliveryView;
-import com.example.demo.seed.PopulationService;
-import com.example.demo.service.DeliverySearchService;
+import com.example.demo.routing.internal.search.DeliveryFilter;
+import com.example.demo.routing.internal.search.DeliveryView;
+import com.example.demo.routing.internal.seed.PopulationService;
+import com.example.demo.routing.internal.service.DeliverySearchService;
 import org.openjdk.jmh.annotations.*;
 import org.springframework.boot.WebApplicationType;
 import org.springframework.boot.builder.SpringApplicationBuilder;

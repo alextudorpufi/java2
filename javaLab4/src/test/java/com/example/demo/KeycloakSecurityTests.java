@@ -1,6 +1,6 @@
 package com.example.demo;
 
-import com.example.demo.config.KeycloakSecurityConfiguration;
+import com.example.demo.identity.internal.config.KeycloakSecurityConfiguration;
 import com.nimbusds.jose.jwk.*;
 import com.nimbusds.jose.jwk.source.ImmutableJWKSet;
 import org.junit.jupiter.api.Test;
